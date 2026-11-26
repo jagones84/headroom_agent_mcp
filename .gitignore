@@ -23,6 +23,3 @@ build/
 
 # local operator memory (never shipped)
 .agent/
-
-# local operator memory (never shipped)
-.agent/
