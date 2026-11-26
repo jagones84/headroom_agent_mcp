@@ -291,9 +291,9 @@ OpenClaw / Linux:
     "servers": {
       "headroom_agent_discovery": {
         "enabled": true,
-        "command": "/home/jagones/Repositories/headroom_agent_mcp/scripts/headroom_agent_stdio_unix.sh",
+        "command": "/home/jagones/Repositories/MyRepos/headroom_agent_mcp/scripts/headroom_agent_stdio_unix.sh",
         "args": [],
-        "cwd": "/home/jagones/Repositories/headroom_agent_mcp",
+        "cwd": "/home/jagones/Repositories/MyRepos/headroom_agent_mcp",
         "connectionTimeoutMs": 120000
       }
     }

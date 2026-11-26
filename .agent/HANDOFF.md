@@ -236,7 +236,7 @@ Obiettivo: tenere ~75% di risparmio **senza** degradare il summary, dando al LLM
     - `/home/jagones/.openclaw/openclaw.json.bak-20260919-145659`
   - entry attiva in `~/.openclaw/openclaw.json`:
     - `headroom_agent_discovery`
-    - `command=/home/jagones/Repositories/headroom_agent_mcp/scripts/headroom_agent_stdio_unix.sh`
+    - `command=/home/jagones/Repositories/MyRepos/headroom_agent_mcp/scripts/headroom_agent_stdio_unix.sh`
 2. Verifica host:
   - `openclaw mcp doctor` -> `headroom_agent_discovery: ok`
   - `openclaw mcp probe` -> `headroom_agent_discovery: 1 tools`

@@ -61,7 +61,7 @@ def main() -> int:
     prompt = (
         "Use the headroom_agent_discovery MCP tool once. "
         "Objective: find where the MCP tool is registered in this repo and which file the parent "
-        "agent should read raw first. Scope only /home/jagones/Repositories/headroom_agent_mcp. "
+        "agent should read raw first. Scope only /home/jagones/Repositories/MyRepos/headroom_agent_mcp. "
         "Return a compact answer with tool name, first candidate file, and recommended next raw read."
     )
     session_key = f"agent:coordinator:explicit:headroom-agent-mcp-e2e-{uuid.uuid4().hex}"

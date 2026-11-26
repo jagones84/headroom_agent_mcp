@@ -60,13 +60,13 @@ the noisy web payload never enters its context.
 
 | Thing | Path |
 | --- | --- |
-| Upstream repo | `/home/jagones/Repositories/headroom` |
-| Headroom venv (proxy + MCP live here) | `/home/jagones/Repositories/headroom/.venv` |
+| Upstream repo | `/home/jagones/Repositories/third-parties/headroom` |
+| Headroom venv (proxy + MCP live here) | `/home/jagones/Repositories/third-parties/headroom/.venv` |
 | Proxy log | `~/.headroom/proxy.log` |
 | Proxy request log (JSONL) | `~/.headroom/proxy.jsonl` |
 | CCR store (retrieval cache) | `~/.headroom/ccr_store.db` |
 | Proxy pid | `~/.headroom/proxy.pid` |
-| Our repo / subagent venv | `/home/jagones/Repositories/headroom_agent_mcp`, `~/.venvs/headroom_agent_mcp` |
+| Our repo / subagent venv | `/home/jagones/Repositories/MyRepos/headroom_agent_mcp`, `~/.venvs/headroom_agent_mcp` |
 | OpenClaw config | `~/.openclaw/openclaw.json` (timestamped backups next to it) |
 | API keys | `~/.hermes/.env` (`OPENROUTER_API_KEY`, `BRAVE_API_KEY`, `TAVILY_API_KEY`) |
 
